@@ -1,7 +1,7 @@
 {
  "checkpoints": {
-  "TG-Twilight/AWAvenue-Ads-Rule": "2026-11-16T01:12:43Z",
-  "privacy-protection-tools/anti-AD": "2026-11-16T01:12:43Z"
+  "TG-Twilight/AWAvenue-Ads-Rule": "2026-11-29T01:23:47Z",
+  "privacy-protection-tools/anti-AD": "2026-11-29T01:23:47Z"
  },
  "domains": {
   "0.client-channel.google.com": {
@@ -1151,7 +1151,7 @@
   "ads.google.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-16T01:12:46Z",
+    "detected": "2026-11-29T01:23:49Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "ads.google.com",
@@ -8332,7 +8332,7 @@
   "dig.bdurl.net": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-16T01:12:46Z",
+    "detected": "2026-11-29T01:23:49Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "dig.bdurl.net",
@@ -10643,6 +10643,17 @@
      ],
      "kind": "dns-exclusion",
      "repo": "AdguardTeam/AdGuardSDNSFilter"
+    },
+    {
+     "action": "curated allowlist entry",
+     "issues": [
+      {
+       "n": 267,
+       "repo": "Cats-Team/AdRules"
+      }
+     ],
+     "kind": "referral",
+     "repo": "Cats-Team/AdRules"
     }
    ],
    "status": "active"
@@ -14883,7 +14894,7 @@
   "log.amemv.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-16T01:12:46Z",
+    "detected": "2026-11-29T01:23:49Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "log.amemv.com",
@@ -21144,7 +21155,7 @@
   "seeip.org": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-16T01:12:46Z",
+    "detected": "2026-11-29T01:23:49Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "seeip.org",
@@ -28417,7 +28428,7 @@
    "status": "active"
   }
  },
- "generated_at": "2026-11-25T16:38:19Z",
+ "generated_at": "2026-11-29T01:23:49Z",
  "issues": {
   "TG-Twilight/AWAvenue-Ads-Rule": {
    "112": {
@@ -28607,10 +28618,10 @@
    "197": {
     "comments_count": 9,
     "evidence": null,
-    "issue_state": "open",
+    "issue_state": "closed",
     "status": "no-verdict",
     "title": "[BUG] <问题标题>部分建议拦截或放行的域名",
-    "updated_at": "2026-02-01T14:54:24Z",
+    "updated_at": "2026-11-16T10:11:05Z",
     "verdict": null
    },
    "201": {
@@ -28656,10 +28667,10 @@
    "219": {
     "comments_count": 1,
     "evidence": null,
-    "issue_state": "open",
+    "issue_state": "closed",
     "status": "no-verdict",
     "title": "[误拦截] api.ad.xiaomi.com",
-    "updated_at": "2026-11-14T13:48:05Z",
+    "updated_at": "2026-11-22T16:41:14Z",
     "verdict": null
    },
    "220": {

@@ -1,4 +1,4 @@
-# 误报白名单(带溯源注释) 2026-11-25 | Total: 1321
+# 误报白名单(带溯源注释) 2026-11-29 | Total: 1321
 # 格式: 域名  # 仓库 issue号(报告的问题;维护者处置) — 多仓库来源用 ; 分隔
 0.client-channel.google.com  # anudeep 无issue号(curated allowlist entry)
 07c225f3.online  # AdGuard DNS #1645(https://github.com/easylist/easylist/commit/abaeb1ae5518324a10f469d2a40f96b31bd149a8;编译期剔除:https://github.com/easylist/easylist/commit/abaeb1ae5518324a10f469d2a40f96b31bd149a8)
@@ -499,7 +499,7 @@ fs-im-kefu.7moor-fs1.com  # anti-AD #1028([误杀] fs-im-kefu.7moor-fs1.com;复�
 ftp.bmp.ovh  # AdGuard DNS #574(Blocked by ||relevant-digital.com^; Reported via Telegram: https://t.me/AdGuard_chinese/13741;子域豁免:Blocked by ||relevant-digital.com^; Reported via Telegram: https://t.me/AdGuard_chinese/13741)
 fwmrm.net  # AdGuard DNS #89(maintainer removed from filter;编译期剔除:maintainer removed from filter)
 g.live.com  # anudeep 无issue号(curated allowlist entry)
-g.msn.com  # AdGuard DNS #754(Fixing OneDrive;编译期剔除:Fixing OneDrive)
+g.msn.com  # AdGuard DNS #754(Fixing OneDrive;编译期剔除:Fixing OneDrive); Cats-AdRules #267(curated allowlist entry)
 gate.first-id.fr  # AdGuard DNS #1411(maintainer exempted subdomain;子域豁免:maintainer exempted subdomain)
 gateway.scarf.sh  # anti-AD #1076([误杀] n8n docker image;复核后人工放行)
 gbfek.dfcfw.com  # anti-AD #593([误杀] dfcfw.com 东方财富网 再次被误杀;php白名单)

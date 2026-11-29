@@ -1,6 +1,6 @@
 # 误报域名白名单 — 溯源
 
-自动生成于 2026-11-25;收录标准与判定方法见 README。
+自动生成于 2026-11-29;收录标准与判定方法见 README。
 
 | 域名 | 来源 | 判定 | issue |
 |---|---|---|---|
@@ -556,6 +556,7 @@
 | `fwmrm.net` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#89](https://github.com/AdguardTeam/AdguardDNS/issues/89) |
 | `g.live.com` | anudeepND/whitelist | 策展引用 curated allowlist entry | — |
 | `g.msn.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 Fixing OneDrive | [#754](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/754) |
+| `g.msn.com` | Cats-Team/AdRules | 策展引用 curated allowlist entry | [#267](https://github.com/Cats-Team/AdRules/issues/267) |
 | `gate.first-id.fr` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 子域豁免 maintainer exempted subdomain | [#1411](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/1411) |
 | `gateway.scarf.sh` | privacy-protection-tools/anti-AD | issue确认(进复核队列后人工批准) 加白 | [#1076](https://github.com/privacy-protection-tools/anti-AD/issues/1076) |
 | `gbfek.dfcfw.com` | privacy-protection-tools/anti-AD | 白名单php(v=0) #593 | [#593](https://github.com/privacy-protection-tools/anti-AD/issues/593) |
