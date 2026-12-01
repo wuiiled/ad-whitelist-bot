@@ -1,4 +1,4 @@
-# Generated: 2026-11-29 | Total: 499
+# Generated: 2026-12-01 | Total: 499
 # 精确档白名单 — 只放行域名自身,不覆盖子域名。
 # 成员:裸根域(eTLD+1, 含 .com.cn/.co.in 等二级公共后缀)且来自裁决型来源(anti-AD php 白名单 / AWAvenue 移除 / AdGuard
 # DNS filter 剔除与豁免 / 人工批准)的条目。这些是上游项目在自家单源语义下的整域

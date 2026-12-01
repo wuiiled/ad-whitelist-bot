@@ -1,6 +1,6 @@
 # 误报域名白名单 — 溯源
 
-自动生成于 2026-11-29;收录标准与判定方法见 README。
+自动生成于 2026-12-01;收录标准与判定方法见 README。
 
 | 域名 | 来源 | 判定 | issue |
 |---|---|---|---|
@@ -1233,6 +1233,7 @@
 | `tanx.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#392](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/392) |
 | `tanx.com` | Cats-Team/AdRules | 策展引用 curated allowlist entry | — |
 | `target-video.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#231337](https://github.com/AdguardTeam/AdguardFilters/issues/231337) |
+| `target.microsoft.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#248066](https://github.com/AdguardTeam/AdguardFilters/issues/248066) |
 | `tawk.to` | anudeepND/whitelist | 策展引用 curated allowlist entry | — |
 | `tbsone.imtt.qq.com` | privacy-protection-tools/anti-AD | 白名单php(v=0) #1098 | [#1098](https://github.com/privacy-protection-tools/anti-AD/issues/1098) |
 | `tdid.m.qq.com` | privacy-protection-tools/anti-AD | 白名单php(v=0) #1092 | [#1092](https://github.com/privacy-protection-tools/anti-AD/issues/1092) |

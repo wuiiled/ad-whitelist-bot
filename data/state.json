@@ -1,7 +1,7 @@
 {
  "checkpoints": {
-  "TG-Twilight/AWAvenue-Ads-Rule": "2026-11-29T01:23:47Z",
-  "privacy-protection-tools/anti-AD": "2026-11-29T01:23:47Z"
+  "TG-Twilight/AWAvenue-Ads-Rule": "2026-12-01T09:26:31Z",
+  "privacy-protection-tools/anti-AD": "2026-12-01T09:26:31Z"
  },
  "domains": {
   "0.client-channel.google.com": {
@@ -1151,7 +1151,7 @@
   "ads.google.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-29T01:23:49Z",
+    "detected": "2026-12-01T09:26:33Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "ads.google.com",
@@ -8332,7 +8332,7 @@
   "dig.bdurl.net": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-29T01:23:49Z",
+    "detected": "2026-12-01T09:26:33Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "dig.bdurl.net",
@@ -14894,7 +14894,7 @@
   "log.amemv.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-29T01:23:49Z",
+    "detected": "2026-12-01T09:26:33Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "log.amemv.com",
@@ -21155,7 +21155,7 @@
   "seeip.org": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-11-29T01:23:49Z",
+    "detected": "2026-12-01T09:26:33Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "seeip.org",
@@ -23784,6 +23784,26 @@
      "issues": [
       {
        "n": 231337,
+       "repo": "AdguardTeam/AdguardFilters"
+      }
+     ],
+     "kind": "dns-exclusion",
+     "repo": "AdguardTeam/AdGuardSDNSFilter"
+    }
+   ],
+   "status": "active"
+  },
+  "target.microsoft.com": {
+   "domain": "target.microsoft.com",
+   "in_adguard_filter_now": false,
+   "in_antiad_block_now": false,
+   "in_awavenue_main_now": false,
+   "sources": [
+    {
+     "action": "maintainer removed from filter",
+     "issues": [
+      {
+       "n": 248066,
        "repo": "AdguardTeam/AdguardFilters"
       }
      ],
@@ -28428,7 +28448,7 @@
    "status": "active"
   }
  },
- "generated_at": "2026-11-29T01:23:49Z",
+ "generated_at": "2026-12-01T09:26:33Z",
  "issues": {
   "TG-Twilight/AWAvenue-Ads-Rule": {
    "112": {
@@ -28680,6 +28700,15 @@
     "status": "no-verdict",
     "title": "[误拦截] ,微信小程序 广州交通行讯通  无法正常加载公交列表，无法正常使用",
     "updated_at": "2026-11-08T06:04:56Z",
+    "verdict": null
+   },
+   "222": {
+    "comments_count": 0,
+    "evidence": null,
+    "issue_state": "open",
+    "status": "no-verdict",
+    "title": "[误拦截] 抖音 + 图片/图文内容白屏（p3-tt.byteimg.com 为内容 CDN）",
+    "updated_at": "2026-11-30T07:02:51Z",
     "verdict": null
    },
    "31": {

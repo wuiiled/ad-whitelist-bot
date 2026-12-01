@@ -1,4 +1,4 @@
-# 误报白名单(带溯源注释) 2026-11-29 | Total: 1321
+# 误报白名单(带溯源注释) 2026-12-01 | Total: 1322
 # 格式: 域名  # 仓库 issue号(报告的问题;维护者处置) — 多仓库来源用 ; 分隔
 0.client-channel.google.com  # anudeep 无issue号(curated allowlist entry)
 07c225f3.online  # AdGuard DNS #1645(https://github.com/easylist/easylist/commit/abaeb1ae5518324a10f469d2a40f96b31bd149a8;编译期剔除:https://github.com/easylist/easylist/commit/abaeb1ae5518324a10f469d2a40f96b31bd149a8)
@@ -1101,6 +1101,7 @@ taiga.maven.io  # AdGuard DNS #1876(Blocked by CNAME saymedia.com;子域豁免:B
 tangerine.io  # AdGuard DNS #1645(maintainer removed from filter;编译期剔除:maintainer removed from filter)
 tanx.com  # AdGuard DNS #392(maintainer removed from filter;编译期剔除:maintainer removed from filter); Cats-AdRules 无issue号(curated allowlist entry)
 target-video.com  # AdGuard DNS #231337(maintainer removed from filter;编译期剔除:maintainer removed from filter)
+target.microsoft.com  # AdGuard DNS #248066(maintainer removed from filter;编译期剔除:maintainer removed from filter)
 tawk.to  # anudeep 无issue号(curated allowlist entry)
 tbsone.imtt.qq.com  # anti-AD #1098([误杀] tbsone.imtt.qq.com 是QQ用来加载插件的;php白名单)
 tdid.m.qq.com  # anti-AD #1092([误杀];php白名单); AWAvenue #57(QQ安全中心验证码同步;会修复); Cats-AdRules #208(curated allowlist entry)
