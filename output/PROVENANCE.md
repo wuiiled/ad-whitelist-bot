@@ -1,6 +1,6 @@
 # 误报域名白名单 — 溯源
 
-自动生成于 2026-12-08;收录标准与判定方法见 README。
+自动生成于 2026-12-09;收录标准与判定方法见 README。
 
 | 域名 | 来源 | 判定 | issue |
 |---|---|---|---|
@@ -1297,6 +1297,7 @@
 | `torimochi.line-apps.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 子域豁免 maintainer exempted subdomain | [#114908](https://github.com/AdguardTeam/AdguardFilters/issues/114908) |
 | `totaladblock.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 Blocking by CNAME breaks many banking services; totaladblock.com - is not used to show ads | [#1383](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/1383) |
 | `tourism.visitorlando.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#248403](https://github.com/AdguardTeam/AdguardFilters/issues/248403) |
+| `tourism.visitorlando.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 子域豁免 Blocked by CNAME actonsoftware.com | [#248403](https://github.com/AdguardTeam/AdguardFilters/issues/248403) |
 | `tr.rdrtr.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 子域豁免 Blocked by CNAME go2jump.org | [#1583](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/1583) |
 | `tracemyip.org` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#72064](https://github.com/AdguardTeam/AdguardFilters/issues/72064) |
 | `track.rutarget.ru` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 子域豁免 maintainer exempted subdomain | [#6486](https://github.com/AdguardTeam/AdguardFilters/issues/6486) |

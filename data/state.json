@@ -1,7 +1,7 @@
 {
  "checkpoints": {
-  "TG-Twilight/AWAvenue-Ads-Rule": "2026-12-08T06:47:24Z",
-  "privacy-protection-tools/anti-AD": "2026-12-08T06:47:24Z"
+  "TG-Twilight/AWAvenue-Ads-Rule": "2026-12-09T04:52:38Z",
+  "privacy-protection-tools/anti-AD": "2026-12-09T04:52:38Z"
  },
  "domains": {
   "0.client-channel.google.com": {
@@ -1151,7 +1151,7 @@
   "ads.google.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-08T06:47:27Z",
+    "detected": "2026-12-09T04:52:41Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "ads.google.com",
@@ -8332,7 +8332,7 @@
   "dig.bdurl.net": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-08T06:47:27Z",
+    "detected": "2026-12-09T04:52:41Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "dig.bdurl.net",
@@ -14894,7 +14894,7 @@
   "log.amemv.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-08T06:47:27Z",
+    "detected": "2026-12-09T04:52:41Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "log.amemv.com",
@@ -21155,7 +21155,7 @@
   "seeip.org": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-08T06:47:27Z",
+    "detected": "2026-12-09T04:52:41Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "seeip.org",
@@ -24983,8 +24983,9 @@
    "status": "active"
   },
   "tourism.visitorlando.com": {
+   "adguard_ancestor_block": "ancestor blocked in published AdGuard DNS filter",
    "domain": "tourism.visitorlando.com",
-   "in_adguard_filter_now": false,
+   "in_adguard_filter_now": true,
    "in_antiad_block_now": true,
    "in_awavenue_main_now": false,
    "sources": [
@@ -24997,6 +24998,17 @@
       }
      ],
      "kind": "dns-exclusion",
+     "repo": "AdguardTeam/AdGuardSDNSFilter"
+    },
+    {
+     "action": "Blocked by CNAME actonsoftware.com",
+     "issues": [
+      {
+       "n": 248403,
+       "repo": "AdguardTeam/AdguardFilters"
+      }
+     ],
+     "kind": "dns-exception",
      "repo": "AdguardTeam/AdGuardSDNSFilter"
     }
    ],
@@ -28468,7 +28480,7 @@
    "status": "active"
   }
  },
- "generated_at": "2026-12-08T06:47:27Z",
+ "generated_at": "2026-12-09T04:52:41Z",
  "issues": {
   "TG-Twilight/AWAvenue-Ads-Rule": {
    "112": {
@@ -29813,7 +29825,7 @@
     "evidence": null,
     "status": "no-verdict",
     "title": "[新增拦截] honhedl.com hchm.store hchm887.bj.bcebos.com",
-    "updated_at": "2026-07-15T14:39:11Z",
+    "updated_at": "2026-12-08T09:58:12Z",
     "verdict": null
    },
    "1144": {
