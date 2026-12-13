@@ -1,4 +1,4 @@
-# 误报白名单(带溯源注释) 2026-12-09 | Total: 1323
+# 误报白名单(带溯源注释) 2026-12-13 | Total: 1324
 # 格式: 域名  # 仓库 issue号(报告的问题;维护者处置) — 多仓库来源用 ; 分隔
 0.client-channel.google.com  # anudeep 无issue号(curated allowlist entry)
 07c225f3.online  # AdGuard DNS #1645(https://github.com/easylist/easylist/commit/abaeb1ae5518324a10f469d2a40f96b31bd149a8;编译期剔除:https://github.com/easylist/easylist/commit/abaeb1ae5518324a10f469d2a40f96b31bd149a8)
@@ -693,6 +693,7 @@ livewebbs2.msstatic.com  # Cats-AdRules 无issue号(curated allowlist entry)
 lloydsbankinggroup.tt.omtrdc.net  # AdGuard DNS #1720(Blocked by CNAME data.adobedc.net;子域豁免:Blocked by CNAME data.adobedc.net)
 loadercdn.com  # AdGuard DNS #93(maintainer removed from filter;编译期剔除:maintainer removed from filter)
 localbitcoins.com  # AdGuard DNS #33(maintainer removed from filter;编译期剔除:maintainer removed from filter)
+log-klink.zijieapi.com  # Cats-AdRules 无issue号(curated allowlist entry)
 log-upload.mihoyo.com  # anti-AD #502([误杀]原神游戏更新;php白名单)
 log.go.com  # AdGuard DNS #2011(maintainer removed from filter;编译期剔除:maintainer removed from filter)
 log.mmstat.com  # AdGuard DNS #358(maintainer exempted subdomain;子域豁免:maintainer exempted subdomain)

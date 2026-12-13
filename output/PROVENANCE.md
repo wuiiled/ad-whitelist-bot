@@ -1,6 +1,6 @@
 # 误报域名白名单 — 溯源
 
-自动生成于 2026-12-09;收录标准与判定方法见 README。
+自动生成于 2026-12-13;收录标准与判定方法见 README。
 
 | 域名 | 来源 | 判定 | issue |
 |---|---|---|---|
@@ -782,6 +782,7 @@
 | `lloydsbankinggroup.tt.omtrdc.net` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 子域豁免 Blocked by CNAME data.adobedc.net | [#1720](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/1720) |
 | `loadercdn.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#93](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/93) |
 | `localbitcoins.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#33](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/33) |
+| `log-klink.zijieapi.com` | Cats-Team/AdRules | 策展引用 curated allowlist entry | — |
 | `log-upload.mihoyo.com` | privacy-protection-tools/anti-AD | 白名单php(v=0) #502 | [#502](https://github.com/privacy-protection-tools/anti-AD/issues/502) |
 | `log.go.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 编译期剔除 maintainer removed from filter | [#2011](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/2011) |
 | `log.mmstat.com` | AdguardTeam/AdGuardSDNSFilter | AdGuard DNS filter 子域豁免 maintainer exempted subdomain | [#358](https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/358) |
