@@ -1,7 +1,7 @@
 {
  "checkpoints": {
-  "TG-Twilight/AWAvenue-Ads-Rule": "2026-12-13T08:43:08Z",
-  "privacy-protection-tools/anti-AD": "2026-12-13T08:43:08Z"
+  "TG-Twilight/AWAvenue-Ads-Rule": "2026-12-17T23:40:41Z",
+  "privacy-protection-tools/anti-AD": "2026-12-17T23:40:41Z"
  },
  "domains": {
   "0.client-channel.google.com": {
@@ -1151,7 +1151,7 @@
   "ads.google.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-13T08:43:10Z",
+    "detected": "2026-12-17T23:40:44Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "ads.google.com",
@@ -5500,7 +5500,7 @@
   "click.mz.simba.taobao.com": {
    "domain": "click.mz.simba.taobao.com",
    "in_adguard_filter_now": false,
-   "in_antiad_block_now": true,
+   "in_antiad_block_now": false,
    "in_awavenue_main_now": false,
    "sources": [
     {
@@ -8332,7 +8332,7 @@
   "dig.bdurl.net": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-13T08:43:10Z",
+    "detected": "2026-12-17T23:40:44Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "dig.bdurl.net",
@@ -14908,7 +14908,7 @@
   "log.amemv.com": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-13T08:43:10Z",
+    "detected": "2026-12-17T23:40:44Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "log.amemv.com",
@@ -21169,7 +21169,7 @@
   "seeip.org": {
    "approved_by": "manual_overrides",
    "conflict": {
-    "detected": "2026-12-13T08:43:10Z",
+    "detected": "2026-12-17T23:40:44Z",
     "where": "anti-ad-domains.txt (exact)"
    },
    "domain": "seeip.org",
@@ -21727,6 +21727,26 @@
     }
    ],
    "status": "active"
+  },
+  "simba.taobao.com": {
+   "domain": "simba.taobao.com",
+   "in_adguard_filter_now": false,
+   "in_antiad_block_now": false,
+   "in_awavenue_main_now": false,
+   "sources": [
+    {
+     "action": "已修复",
+     "issues": [
+      {
+       "n": 1155,
+       "repo": "privacy-protection-tools/anti-AD"
+      }
+     ],
+     "kind": "issue-only",
+     "repo": "privacy-protection-tools/anti-AD"
+    }
+   ],
+   "status": "pending"
   },
   "similarweb.com": {
    "domain": "similarweb.com",
@@ -22782,7 +22802,7 @@
   "static.zongheng.com": {
    "domain": "static.zongheng.com",
    "in_adguard_filter_now": false,
-   "in_antiad_block_now": false,
+   "in_antiad_block_now": true,
    "in_awavenue_main_now": false,
    "sources": [
     {
@@ -28494,7 +28514,7 @@
    "status": "active"
   }
  },
- "generated_at": "2026-12-13T08:43:10Z",
+ "generated_at": "2026-12-17T23:40:44Z",
  "issues": {
   "TG-Twilight/AWAvenue-Ads-Rule": {
    "112": {
@@ -29934,6 +29954,17 @@
     "title": "[误杀] ads.cup.com.cn",
     "updated_at": "2026-11-09T10:53:42Z",
     "verdict": null
+   },
+   "1155": {
+    "comments_count": 2,
+    "domains": [
+     "simba.taobao.com"
+    ],
+    "evidence": "已修复",
+    "status": "done",
+    "title": "[误杀]淘宝 web 端商品链接",
+    "updated_at": "2026-12-17T05:30:33Z",
+    "verdict": "confirmed"
    },
    "117": {
     "comments_count": 1,
